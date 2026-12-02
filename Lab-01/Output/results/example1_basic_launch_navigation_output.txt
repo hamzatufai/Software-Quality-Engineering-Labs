@@ -1,0 +1,5 @@
+Title: Google
+Title: Wikipedia
+After Back: Google
+After Forward: Wikipedia
+After Refresh: Wikipedia

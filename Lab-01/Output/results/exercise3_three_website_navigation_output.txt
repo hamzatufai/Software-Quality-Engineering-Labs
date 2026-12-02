@@ -1,0 +1,14 @@
+Website: https://www.google.com
+Title: Google
+Current URL: https://www.google.com/
+--------------------------------------------------
+Website: https://www.wikipedia.org
+Title: Wikipedia
+Current URL: https://www.wikipedia.org/
+--------------------------------------------------
+Website: https://www.python.org
+Title: Welcome to Python.org
+Current URL: https://www.python.org/
+--------------------------------------------------
+After back() twice, Title: Google
+After forward() once, Title: Wikipedia

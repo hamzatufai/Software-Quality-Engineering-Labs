@@ -1,0 +1,2 @@
+Current URL: https://www.python.org/
+Page Title: Welcome to Python.org

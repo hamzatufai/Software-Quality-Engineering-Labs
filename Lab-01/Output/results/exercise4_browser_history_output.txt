@@ -1,0 +1,5 @@
+Opened: Google
+Opened: Wikipedia
+Opened: Welcome to Python.org
+After back() twice, Title: Google
+After forward() once, Title: Wikipedia

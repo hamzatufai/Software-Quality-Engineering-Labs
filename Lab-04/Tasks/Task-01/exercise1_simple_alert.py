@@ -1,4 +1,4 @@
-"""
+    """
 Task-01: Exercise 1 — Simple Alert (accept / dismiss)
 Open the DemoQA Alerts page, trigger the simple alert,
 read its message, and accept it.
